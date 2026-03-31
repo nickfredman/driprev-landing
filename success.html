@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Thank You — Your Midas Sales Operating System Is Ready</title>
+  <meta name="robots" content="noindex, nofollow">
+  <style>
+    :root {
+      --bg: #0c111d;
+      --panel: #121a2a;
+      --panel-2: #172338;
+      --text: #edf2ff;
+      --muted: #b6c0d9;
+      --line: rgba(255,255,255,.12);
+      --accent: #f59e0b;
+      --accent-2: #7dd3fc;
+      --ok: #86efac;
+      --max: 780px;
+    }
+    * { box-sizing: border-box; margin: 0; }
+    body {
+      font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: linear-gradient(180deg, #09101a 0%, #0c111d 100%);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+    a { color: inherit; }
+    .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+    h1, h2, h3 { line-height: 1.12; margin-bottom: 16px; }
+    h1 { font-size: clamp(28px, 5vw, 44px); letter-spacing: -0.03em; }
+    h2 { font-size: clamp(20px, 3.5vw, 28px); letter-spacing: -0.02em; }
+    h3 { font-size: 18px; }
+    p { color: var(--muted); margin-bottom: 16px; }
+    .small { font-size: 14px; color: var(--muted); }
+
+    .hero {
+      padding: 64px 0 48px;
+      text-align: center;
+    }
+    .hero h1 { color: var(--ok); }
+
+    .section { padding: 32px 0; }
+    .section + .section { border-top: 1px solid var(--line); }
+
+    .download-box {
+      background: linear-gradient(135deg, rgba(134,239,172,.08), rgba(134,239,172,.03));
+      border: 2px solid rgba(134,239,172,.3);
+      border-radius: 16px;
+      padding: 32px;
+      text-align: center;
+      margin: 32px 0;
+    }
+    .download-box h2 { color: var(--text); margin-bottom: 8px; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 17px;
+      padding: 16px 32px;
+      border-radius: 12px;
+      border: none;
+      cursor: pointer;
+      transition: opacity .15s;
+    }
+    .btn:hover { opacity: .88; }
+    .btn-download {
+      background: linear-gradient(135deg, var(--ok), #4ade80);
+      color: #121212;
+      font-size: 18px;
+      margin: 16px 0;
+    }
+
+    .card {
+      background: linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.015));
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 16px;
+    }
+    .card h3 { margin-bottom: 8px; }
+    .card p:last-child { margin-bottom: 0; }
+
+    .steps { counter-reset: step; list-style: none; padding: 0; }
+    .steps li {
+      counter-increment: step;
+      padding: 12px 0 12px 48px;
+      position: relative;
+      color: var(--muted);
+    }
+    .steps li::before {
+      content: counter(step);
+      position: absolute;
+      left: 0;
+      top: 10px;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: rgba(245,158,11,.15);
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 15px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .steps li strong { color: var(--text); }
+
+    .support-box {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 24px;
+      text-align: center;
+      margin: 32px 0;
+    }
+    .support-box a { color: var(--accent-2); text-decoration: underline; }
+
+    @media (max-width: 640px) {
+      .wrap { padding: 0 16px; }
+      .hero { padding: 48px 0 32px; }
+      .btn { font-size: 16px; padding: 14px 24px; }
+    }
+  </style>
+</head>
+<body>
+<main class="wrap">
+
+  <section class="hero">
+    <h1>Thank you for your purchase!</h1>
+    <p style="font-size: 19px;">Your Midas Sales Operating System is ready to download.</p>
+  </section>
+
+  <div class="download-box">
+    <h2>Download Your Kit</h2>
+    <p>Click the button below to download the complete package (ZIP file, ~30 KB).</p>
+    <a class="btn btn-download" href="/dl-midas-sales-kit-a7f3e9.zip" download>Download the Midas Sales Operating System</a>
+    <p class="small" style="margin-top: 12px; margin-bottom: 0;">Save this page — you can re-download anytime by bookmarking this URL.</p>
+  </div>
+
+  <section class="section">
+    <h2>What to do first</h2>
+    <ol class="steps">
+      <li><strong>Unzip the download</strong> and open the folder. You'll see a clean directory with everything organized.</li>
+      <li><strong>Open START-HERE.md</strong> — this is your 60-minute implementation plan. It walks you through exactly what to set up and in what order.</li>
+      <li><strong>Create your soul files</strong> — use the templates in <code>01-soul-files/</code> to set up <code>SOUL.md</code>, <code>USER.md</code>, <code>MEMORY.md</code>, and <code>AGENTS.md</code> in your own workspace.</li>
+      <li><strong>Pick one workflow</strong> — sales, content, ops, or finance — from <code>05-automation-blueprints/</code> and run one real loop today.</li>
+      <li><strong>Send your first systematic follow-up</strong> — use the templates in <code>templates/</code> and the worked examples to send a real outreach message within 15 minutes.</li>
+    </ol>
+  </section>
+
+  <section class="section">
+    <h2>What's in the package</h2>
+
+    <div class="card">
+      <h3>Core System</h3>
+      <p>Soul files, memory patterns, agent handoffs, JSON contracts, and automation blueprints for sales, content, ops, and finance.</p>
+    </div>
+
+    <div class="card">
+      <h3>Templates &amp; Worked Examples</h3>
+      <p>Lead intake tracker, objection log, buyer signal tracker, revenue scoreboard, customer success tracker — plus real worked examples for content CTAs, daily P&amp;L, and customer onboarding.</p>
+    </div>
+
+    <div class="card">
+      <h3>Bonus Materials</h3>
+      <p>7-day first sale sprint, sellability audit checklist, buyer handoff checklist, and proof-of-work digest template.</p>
+    </div>
+  </section>
+
+  <div class="support-box">
+    <h3>Need help?</h3>
+    <p style="margin-bottom: 0;">If you have any issues with your download or questions about the system, email us at <a href="mailto:nick@driprev.com">nick@driprev.com</a> and we'll get back to you within 24 hours.</p>
+  </div>
+
+  <section class="section" style="padding-bottom: 64px; text-align: center;">
+    <p class="small">You purchased the Midas Sales Operating System. Your 30-day money-back guarantee is active. If at any point you don't think this was worth every penny, email us one word: "refund."</p>
+  </section>
+
+</main>
+</body>
+</html>
